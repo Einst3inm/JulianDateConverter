@@ -1,0 +1,30 @@
+{
+  "name": "Julian Days",
+  "short_name": "Julian Days",
+  "description": "Turn a date and time into a Julian Date, and a Julian Date back into a date and time.",
+  "lang": "en",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#3C4BB2",
+  "theme_color": "#3C4BB2",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-512-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
